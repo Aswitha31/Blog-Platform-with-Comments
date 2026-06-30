@@ -1,0 +1,302 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  background: #f5f7fb;
+  color: #1f2937;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, #a5b4fc, transparent 28%),
+    radial-gradient(circle at bottom right, #93c5fd, transparent 24%),
+    #f5f7fb;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.app-shell {
+  min-height: 100vh;
+}
+
+.view {
+  display: none;
+  padding: 32px 16px;
+}
+
+.view.active {
+  display: block;
+}
+
+.auth-card {
+  width: min(420px, 100%);
+  margin: 5vh auto;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 24px;
+  padding: 32px;
+  box-shadow: 0 18px 80px rgba(37, 99, 235, 0.18);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-badge {
+  width: 48px;
+  height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: #fff;
+}
+
+.brand h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+.auth-tabs {
+  display: flex;
+  gap: 8px;
+  margin: 28px 0 20px;
+  background: #eef2ff;
+  padding: 6px;
+  border-radius: 14px;
+}
+
+.tab {
+  flex: 1;
+  border: none;
+  padding: 10px;
+  background: transparent;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.tab.active {
+  background: #ffffff;
+  box-shadow: 0 2px 12px rgba(99, 102, 241, 0.1);
+}
+
+.auth-form {
+  display: none;
+}
+
+.auth-form.active {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.auth-form label,
+.post-form input,
+.post-form textarea {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.auth-form span,
+.post-form span {
+  font-weight: 600;
+}
+
+.auth-form input,
+.post-form input,
+.post-form textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #dbeafe;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.auth-form input:focus,
+.post-form input:focus,
+.post-form textarea:focus {
+  outline: 2px solid #93c5fd;
+}
+
+.submit-btn,
+.ghost-btn,
+.icon-btn {
+  border: none;
+  cursor: pointer;
+}
+
+.submit-btn {
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #4338ca, #6366f1);
+  color: #fff;
+  font-weight: 600;
+}
+
+.dashboard {
+  width: min(900px, 100%);
+  margin: 0 auto;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.24em;
+  font-size: 10px;
+  color: #6366f1;
+  margin: 0;
+}
+
+.dashboard-header h2 {
+  margin: 0;
+}
+
+.ghost-btn {
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: #eef2ff;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.65);
+  border: 1px solid rgba(226, 232, 240, 0.4);
+  box-shadow: 0 10px 35px rgba(15, 23, 42, 0.05);
+  border-radius: 24px;
+}
+
+.composer {
+  padding: 24px;
+  margin-top: 24px;
+}
+
+.post-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.composer-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.posts-container {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.post-card {
+  padding: 24px;
+}
+
+.post-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.post-card h3 {
+  margin: 0;
+}
+
+.post-meta {
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+.post-content {
+  white-space: pre-wrap;
+}
+
+.action-group {
+  display: flex;
+  gap: 8px;
+}
+
+.icon-btn {
+  padding: 8px 10px;
+  background: #eef2ff;
+  border-radius: 10px;
+}
+
+.comment-section {
+  margin-top: 18px;
+  padding-top: 18px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.comment-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.comment-item {
+  background: #f8fafc;
+  padding: 12px;
+  border-radius: 14px;
+}
+
+.comment-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.comment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.comment-form textarea {
+  min-height: 90px;
+}
+
+@media (max-width: 700px) {
+  .auth-card {
+    padding: 22px;
+  }
+
+  .composer {
+    padding: 16px;
+  }
+
+  .post-card {
+    padding: 16px;
+  }
+
+  .composer-actions {
+    flex-direction: column;
+  }
+}

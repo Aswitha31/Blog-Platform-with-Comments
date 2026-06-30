@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog Platform</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section id="auth-view" class="view active">
+        <div class="auth-card">
+          <div class="brand">
+            <span class="brand-badge">✍️</span>
+            <h1>BlogSphere</h1>
+          </div>
+
+          <div class="auth-tabs">
+            <button id="login-tab" class="tab active" type="button">Login</button>
+            <button id="register-tab" class="tab" type="button">Register</button>
+          </div>
+
+          <form id="login-form" class="auth-form active">
+            <label>
+              <span>Email</span>
+              <input id="login-email" name="email" type="email" required />
+            </label>
+            <label>
+              <span>Password</span>
+              <input id="login-password" name="password" type="password" required />
+            </label>
+            <button class="submit-btn" type="submit">Login</button>
+          </form>
+
+          <form id="register-form" class="auth-form">
+            <label>
+              <span>Username</span>
+              <input id="register-username" name="username" type="text" required />
+            </label>
+            <label>
+              <span>Email</span>
+              <input id="register-email" name="email" type="email" required />
+            </label>
+            <label>
+              <span>Password</span>
+              <input id="register-password" name="password" type="password" minlength="6" required />
+            </label>
+            <button class="submit-btn" type="submit">Create account</button>
+          </form>
+        </div>
+      </section>
+
+      <section id="dashboard-view" class="view">
+        <div class="dashboard">
+          <header class="dashboard-header">
+            <div>
+              <p class="eyebrow">Welcome back</p>
+              <h2 id="welcome-name">Stories</h2>
+            </div>
+            <button id="logout-btn" class="ghost-btn" type="button">Logout</button>
+          </header>
+
+          <section class="composer card">
+            <h3 id="composer-title">Create post</h3>
+            <form id="post-form" class="post-form">
+              <input id="post-title" name="title" type="text" placeholder="Post title" required />
+              <textarea id="post-content" name="content" rows="6" placeholder="What's on your mind?" required></textarea>
+              <div class="composer-actions">
+                <button class="submit-btn" type="submit" id="submit-post-btn">Publish post</button>
+                <button id="cancel-edit-btn" class="ghost-btn hidden" type="button">Cancel edit</button>
+              </div>
+            </form>
+          </section>
+
+          <section id="posts-container" class="posts-container"></section>
+        </div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
